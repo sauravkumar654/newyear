@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 15px 50px;
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, #f8edd9, transparent 70%),
+        #e6d3b5;
+    color: #493426;
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.scrapbook {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 35px;
+    background: #f8f0df;
+    border: 1px solid #cbb899;
+    box-shadow: 0 10px 35px #65452c30;
+    position: relative;
+}
+
+.topline {
+    text-align: center;
+    font: 11px Arial, sans-serif;
+    letter-spacing: 4px;
+    color: #987657;
+    text-transform: uppercase;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(35px, 7vw, 55px);
+    font-weight: normal;
+    margin: 25px 0 10px;
+}
+
+h2 {
+    font-weight: normal;
+    text-align: center;
+    font-size: 27px;
+}
+
+.subtitle {
+    text-align: center;
+    font-style: italic;
+    color: #94765c;
+    margin-bottom: 35px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.handwritten {
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+    line-height: 1.5;
+}
+
+.paper-note {
+    padding: 25px;
+    margin: 25px 0;
+    background: #eee0c7;
+    border-left: 3px solid #ad8260;
+    transform: rotate(-0.5deg);
+}
+
+.stamp {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #9a7758;
+    margin: 30px 0;
+}
+
+.divider {
+    text-align: center;
+    color: #ad8766;
+    letter-spacing: 8px;
+    margin: 35px 0;
+}
+
+.signature {
+    text-align: right;
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid #d6c2a4;
+}
+
+nav a {
+    text-decoration: none;
+    color: #79583e;
+    border: 1px solid #cdb99a;
+    padding: 9px 13px;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background: #79583e;
+    color: #fff4e5;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #a0876c;
+}
+
+@media (max-width: 600px) {
+    body { padding: 12px 8px 30px; }
+
+    .scrapbook {
+        padding: 25px 18px;
+        margin: 12px auto;
+    }
+
+    p { font-size: 16px; }
+
+    nav { gap: 7px; }
+
+    nav a { padding: 8px 10px; }
+}

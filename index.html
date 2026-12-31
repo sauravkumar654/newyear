@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Nidhi ❤️</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #211711;
+            color: #ead9bd;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        .welcome {
+            width: min(90%, 470px);
+            padding: 55px 25px;
+            border: 1px solid #80634b;
+            background: #302219;
+            box-shadow: 0 15px 50px #0008;
+        }
+
+        .small {
+            letter-spacing: 4px;
+            font: 11px Arial, sans-serif;
+            color: #b99a78;
+        }
+
+        h1 {
+            font-size: clamp(42px, 10vw, 68px);
+            margin: 28px 0 15px;
+            font-weight: normal;
+        }
+
+        .subtitle {
+            font-style: italic;
+            color: #cbb69b;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 24px;
+            background: #b99a78;
+            color: #241811;
+            border: 0;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        button:hover { background: #d3b999; }
+
+        .signature {
+            margin-top: 20px;
+            letter-spacing: 3px;
+            font-size: 12px;
+        }
+
+        #storyFrame {
+            display: none;
+            width: 100%;
+            height: 100vh;
+            border: 0;
+            background: #f2e5d0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music/our-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="welcome" id="welcomeScreen">
+        <div class="small">A LITTLE SURPRISE FOR YOU</div>
+
+        <h1>For Nidhi ♥</h1>
+
+        <p class="subtitle">
+            Seven years of us, wrapped in a little scrapbook.
+        </p>
+
+        <button onclick="openStory()">
+            Open our story & play music
+        </button>
+
+        <div class="signature">— Saurav (kutte)</div>
+    </div>
+
+    <iframe
+        id="storyFrame"
+        name="storyFrame"
+        title="Our scrapbook">
+    </iframe>
+
+    <script>
+        function openStory() {
+            const music = document.getElementById("backgroundMusic");
+
+            music.play().then(() => {
+                document.getElementById("welcomeScreen").style.display = "none";
+                const frame = document.getElementById("storyFrame");
+                frame.style.display = "block";
+                frame.src = "beginning.html";
+            }).catch(() => {
+                alert("Music couldn't start. Please check the MP3 file.");
+            });
+        }
+    </script>
+
+</body>
+</html>
