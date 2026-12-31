@@ -76,7 +76,7 @@
 <body>
 
     <audio id="backgroundMusic" loop>
-        <source src="assets/music/our-song.mp3" type="audio/mpeg">
+       <source src="our-song.mp3" type="audio/mpeg">
     </audio>
 
     <div class="welcome" id="welcomeScreen">
@@ -102,18 +102,18 @@
     </iframe>
 
     <script>
-        function openStory() {
-            const music = document.getElementById("backgroundMusic");
+       function openStory() {
+  const music = document.getElementById("backgroundMusic");
+  const frame = document.getElementById("storyFrame");
 
-            music.play().then(() => {
-                document.getElementById("welcomeScreen").style.display = "none";
-                const frame = document.getElementById("storyFrame");
-                frame.style.display = "block";
-                frame.src = "beginning.html";
-            }).catch(() => {
-                alert("Music couldn't start. Please check the MP3 file.");
-            });
-        }
+  document.getElementById("welcomeScreen").style.display = "none";
+  frame.style.display = "block";
+  frame.src = "beginning.html";
+
+  music.play().catch(() => {
+    console.log("Music could not start.");
+  });
+}
     </script>
 
 </body>
